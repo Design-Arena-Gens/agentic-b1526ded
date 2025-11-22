@@ -1,0 +1,160 @@
+:root {
+  --blue: #1f6feb;
+  --green: #2ea043;
+  --orange: #fb8c00;
+  --grey: #6e7781;
+  --purple: #7e5bef;
+  --teal: #1abc9c;
+  --red: #e74c3c;
+  --bg: #ffffff;
+  --text: #0f172a;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 40px 24px 84px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+section {
+  margin: 28px 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.chart-type {
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.color-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 12px;
+}
+
+.color-key .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  display: inline-block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead th {
+  text-align: left;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 12px;
+}
+
+tbody td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.button {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: #0ea5e9;
+  color: white;
+  padding: 10px 14px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
+
+.button.secondary {
+  background: white;
+  color: #0f172a;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: white;
+  }
+  .container {
+    padding: 24px;
+  }
+  section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .actions {
+    display: none;
+  }
+}
+
